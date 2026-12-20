@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+alembic
+pymysql
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+pydantic-settings
+opencv-python
+ultralytics
+insightface
+onnxruntime>=1.24.1
+pandas
+reportlab
+pytest
+requests
